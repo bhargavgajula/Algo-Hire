@@ -1,0 +1,36 @@
+# Secrets & environment variables (NEVER commit tokens, passwords, or API keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+*token*
+!api/collection.json
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Node / Playwright / Cypress
+node_modules/
+npm-debug.log*
+playwright-report/
+test-results/
+blob-report/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Temp / scratch
+*.tmp
+*.bak
+~$*
