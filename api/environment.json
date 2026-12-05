@@ -1,0 +1,14 @@
+{
+  "id": "e1f2a3b4-2222-4444-8888-restfulbookerenv01",
+  "name": "Restful-Booker-QA-Env",
+  "values": [
+    { "key": "baseUrl", "value": "https://restful-booker.herokuapp.com", "type": "default", "enabled": true },
+    { "key": "websiteUrl", "value": "https://automationintesting.online", "type": "default", "enabled": true },
+    { "key": "authUsername", "value": "", "type": "default", "enabled": true },
+    { "key": "authPassword", "value": "", "type": "secret", "enabled": true },
+    { "key": "token", "value": "", "type": "secret", "enabled": true },
+    { "key": "bookingId", "value": "", "type": "default", "enabled": true },
+    { "key": "uiToken", "value": "", "type": "secret", "enabled": true }
+  ],
+  "_postman_variable_scope": "environment"
+}
